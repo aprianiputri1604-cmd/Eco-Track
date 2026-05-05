@@ -1,0 +1,12 @@
+{
+  "name": "Eco Track",
+  "description": "A startup-style eco-friendly habit tracker with community feed and rewards.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "habit-tracking",
+    "gamification",
+    "social-feed"
+  ]
+}

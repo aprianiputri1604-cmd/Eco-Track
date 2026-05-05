@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lexend", sans-serif;
+
+  --color-primary: #1E5128;
+  --color-primary-light: #4E944F;
+  --color-primary-container: #D8E9D6;
+  --color-secondary: #0d631b;
+  --color-secondary-container: #B8D8B8;
+  --color-tertiary: #4A6741;
+  --color-background: #F4F9F4;
+  --color-surface: #FFFFFF;
+  --color-on-surface-variant: #5A6359;
+  --color-outline: rgba(30, 81, 40, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-black tracking-tighter uppercase text-primary;
+  }
+}
+
+.glass-card {
+  @apply bg-white/60 border border-primary/5 shadow-sm;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.editorial-label {
+  @apply text-[10px] uppercase tracking-[0.2em] font-bold text-primary/50;
+}
